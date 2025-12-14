@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\memoria dinamica\bin\Debug\net8.0\memoria dinamica.exe
+C:\Users\Usuario\source\repos\memoria dinamica\bin\Debug\net8.0\memoria dinamica.deps.json
+C:\Users\Usuario\source\repos\memoria dinamica\bin\Debug\net8.0\memoria dinamica.runtimeconfig.json
+C:\Users\Usuario\source\repos\memoria dinamica\bin\Debug\net8.0\memoria dinamica.dll
+C:\Users\Usuario\source\repos\memoria dinamica\bin\Debug\net8.0\memoria dinamica.pdb
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.dll
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\refint\memoria dinamica.dll
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.pdb
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\memoria dinamica.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\memoria dinamica\obj\Debug\net8.0\ref\memoria dinamica.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "memoria dinamica/1.0.0": {
+        "runtime": {
+          "memoria dinamica.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "memoria dinamica/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
